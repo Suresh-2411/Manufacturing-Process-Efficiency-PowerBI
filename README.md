@@ -124,38 +124,35 @@ The objective is to transform manufacturing data into meaningful business insigh
 
 ![Category Analysis](Images/category-analysis.png)
 
-### **4. Inventory Overview**
+**4. Inventory Overview**
 
 ![Inventory Overview](Images/inventory-overview.png)
 
-### **5. Waste Trend Analysis**
+**5. Waste Trend Analysis**
 
 ![Waste Trend](Images/waste-trend.png)
 
-### **6. Production Trend Analysis**
+**6. Production Trend Analysis**
 
 ![Production Trend](Images/production-trend.png)
 
-### **7. Lead Time Trend Analysis**
+**7. Lead Time Trend Analysis**
 
 ![Lead Time Trend](Images/lead-time-trend.png)
 
-### **8. Production Hours Trend Analysis**
+**8. Production Hours Trend Analysis**
 
 ![Production Hours Trend](Images/production-hours-trend.png)
 
-### **9. On-Time Production Trend**
+**9. On-Time Production Trend**
 
 ![On-Time Production Trend](Images/on-time-production-trend.png)
 
-### **10. Waste Percentage Trend**
+**10. Waste Percentage Trend**
 
 ![Waste Percentage Trend](Images/waste-percentage-trend.png)
 
-## **👨‍💻 Author**
+**👨‍💻 Author**
 
 **Suresh Kumar A**
 
-B.E. Computer Science and Engineering | 2026 Graduate
-
-Interested in Data Analytics, Business Intelligence, and Data Visualization.
